@@ -1,3 +1,0 @@
-jpeglib>=1.0
-numpy
-pillow
